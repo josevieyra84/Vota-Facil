@@ -1,0 +1,263 @@
+        .voting-section {
+            padding: 60px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .voting-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 30px;
+        }
+        
+        .voting-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .voting-header h2 {
+            color: var(--primary);
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .voting-header p {
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+        
+        .voter-selection {
+            margin-bottom: 30px;
+        }
+        
+        .voter-selection label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .voter-selection select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+        
+        .alliance-options {
+            margin-top: 30px;
+        }
+        
+        .alliance-card {
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .alliance-card:hover {
+            background-color: #e9f5f2;
+            border-color: var(--primary);
+        }
+        
+        .alliance-card.selected {
+            background-color: #e3f2fd;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px rgba(0, 104, 71, 0.2);
+        }
+        
+        .alliance-radio {
+            margin-right: 15px;
+        }
+        
+        .alliance-info {
+            flex-grow: 1;
+        }
+        
+        .alliance-name {
+            font-weight: 600;
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 5px;
+        }
+        
+        .alliance-type {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        .vote-button {
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .vote-image {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .vote-image img {
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .message {
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .message.success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .message.error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        .steps {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .steps::before {
+            content: '';
+            position: absolute;
+            top: 15px;
+            left: 40px;
+            right: 40px;
+            height: 2px;
+            background: #ddd;
+            z-index: 1;
+        }
+        
+        .step {
+            width: 33.33%;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .step-number {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: #ddd;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            font-weight: 600;
+            position: relative;
+        }
+        
+        .step.active .step-number,
+        .step.completed .step-number {
+            background-color: var(--primary);
+        }
+        
+        .step-text {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        .step.active .step-text,
+        .step.completed .step-text {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+.alliance-card.disabled {
+    opacity: 0.7;
+    background-color: #f1f1f1;
+    cursor: not-allowed;
+    border-color: #ccc;
+}
+
+.alliance-voted {
+    color: var(--secondary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+.confirmation-step {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.confirmation-step h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.confirmation-info {
+    margin-bottom: 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.confirmation-info p {
+    margin-bottom: 10px;
+}
+
+.confirmation-warning {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.confirmation-warning i {
+    font-size: 2rem;
+    margin-right: 15px;
+    color: #f5c200;
+}
+
+.vote-confirmed {
+    text-align: center;
+}
+
+.vote-confirmed .vote-image {
+    margin: 30px auto;
+}
+
+.btn-tertiary {
+    background-color: #f8f9fa;
+    color: var(--gray);
+    border: 1px solid #ddd;
+    margin-left: 10px;
+}
+
+.btn-tertiary:hover {
+    background-color: #e9ecef;
+    color: var(--dark);
+}
